@@ -1,0 +1,35 @@
+{
+  "id": "nx-original-coolnight",
+  "label": "冷夜",
+  "source_kind": "original-procedural",
+  "license": "CC0-1.0",
+  "input_space": "srgb",
+  "output_space": "srgb",
+  "native_table": "table.d4lut",
+  "native_format": {
+    "grid": 9,
+    "channels": 3,
+    "bits": 10,
+    "bytes": 4380
+  },
+  "recipe": {
+    "contrast": 1.1,
+    "saturation": 0.8,
+    "tint": [
+      -0.02,
+      0.002,
+      0.023
+    ],
+    "lift": 0.006
+  },
+  "compiler": {
+    "method": "fit",
+    "tables": {
+      "table.d4lut": "54959a6a208c8be83620f7a430f3e79175a5a50bc689d06d3aa4943fe15d0629"
+    }
+  },
+  "calibration": {
+    "camera": "NX300M",
+    "status": "unmeasured"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "nx300-adjust-base",
+  "label": "中性微调",
+  "source_kind": "original-procedural",
+  "license": "CC0-1.0",
+  "input_space": "srgb",
+  "output_space": "srgb",
+  "native_table": "table.d4lut",
+  "native_format": {
+    "grid": 9,
+    "channels": 3,
+    "bits": 10,
+    "bytes": 4380
+  },
+  "recipe": {
+    "contrast": 1.0,
+    "saturation": 1.0,
+    "tint": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "lift": 0.0
+  },
+  "compiler": {
+    "method": "identity",
+    "tables": {
+      "table.d4lut": "b2cf224dfbd81006c411ab5d597f2e53d19a9b22831dc292c1b4ad51b83347a2"
+    }
+  },
+  "calibration": {
+    "camera": "NX300M",
+    "status": "unmeasured"
+  }
+}

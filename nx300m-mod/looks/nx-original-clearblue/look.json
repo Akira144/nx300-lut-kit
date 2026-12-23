@@ -1,0 +1,35 @@
+{
+  "id": "nx-original-clearblue",
+  "label": "晴蓝",
+  "source_kind": "original-procedural",
+  "license": "CC0-1.0",
+  "input_space": "srgb",
+  "output_space": "srgb",
+  "native_table": "table.d4lut",
+  "native_format": {
+    "grid": 9,
+    "channels": 3,
+    "bits": 10,
+    "bytes": 4380
+  },
+  "recipe": {
+    "contrast": 1.03,
+    "saturation": 0.9,
+    "tint": [
+      -0.012,
+      0.009,
+      0.025
+    ],
+    "lift": 0.012
+  },
+  "compiler": {
+    "method": "fit",
+    "tables": {
+      "table.d4lut": "fdb3287031632c78bff4c84811caa47a1fa821b76daa1af8fecf94c303381135"
+    }
+  },
+  "calibration": {
+    "camera": "NX300M",
+    "status": "unmeasured"
+  }
+}

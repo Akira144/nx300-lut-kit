@@ -1,0 +1,35 @@
+{
+  "id": "nx-original-sunlight",
+  "label": "暖阳",
+  "source_kind": "original-procedural",
+  "license": "CC0-1.0",
+  "input_space": "srgb",
+  "output_space": "srgb",
+  "native_table": "table.d4lut",
+  "native_format": {
+    "grid": 9,
+    "channels": 3,
+    "bits": 10,
+    "bytes": 4380
+  },
+  "recipe": {
+    "contrast": 1.04,
+    "saturation": 0.92,
+    "tint": [
+      0.026,
+      0.008,
+      -0.02
+    ],
+    "lift": 0.01
+  },
+  "compiler": {
+    "method": "fit",
+    "tables": {
+      "table.d4lut": "14a87db194cad9fa927ba11fe5f8b5b7987a242ddd28c3fbdffe87084f182755"
+    }
+  },
+  "calibration": {
+    "camera": "NX300M",
+    "status": "unmeasured"
+  }
+}

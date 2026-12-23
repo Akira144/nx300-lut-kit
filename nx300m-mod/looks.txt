@@ -1,0 +1,5 @@
+nx300-hard-mono|硬调黑白|0|0|0|0|0|0|0
+nx-original-sunlight|暖阳|0|0|0|0|0|0|0
+nx-original-clearblue|清蓝|0|0|0|0|0|0|0
+nx-original-softcolor|柔彩|0|0|0|0|0|0|0
+nx-original-coolnight|冷夜|0|0|0|0|0|0|0

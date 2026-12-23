@@ -1,0 +1,35 @@
+{
+  "id": "nx-original-softcolor",
+  "label": "柔彩",
+  "source_kind": "original-procedural",
+  "license": "CC0-1.0",
+  "input_space": "srgb",
+  "output_space": "srgb",
+  "native_table": "table.d4lut",
+  "native_format": {
+    "grid": 9,
+    "channels": 3,
+    "bits": 10,
+    "bytes": 4380
+  },
+  "recipe": {
+    "contrast": 0.9,
+    "saturation": 0.82,
+    "tint": [
+      0.012,
+      0.002,
+      0.006
+    ],
+    "lift": 0.025
+  },
+  "compiler": {
+    "method": "fit",
+    "tables": {
+      "table.d4lut": "ba24f85864bcdfbf0311476ab637afb5a1cf0eee48291b584c92e5fd28db2287"
+    }
+  },
+  "calibration": {
+    "camera": "NX300M",
+    "status": "unmeasured"
+  }
+}

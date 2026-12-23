@@ -1,0 +1,35 @@
+{
+  "id": "nx300-hard-mono",
+  "label": "硬调黑白",
+  "source_kind": "original-procedural",
+  "license": "CC0-1.0",
+  "input_space": "srgb",
+  "output_space": "srgb",
+  "native_table": "table.d4lut",
+  "native_format": {
+    "grid": 9,
+    "channels": 3,
+    "bits": 10,
+    "bytes": 4380
+  },
+  "recipe": {
+    "contrast": 1.05,
+    "saturation": 0.0,
+    "tint": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "lift": 0.0
+  },
+  "compiler": {
+    "method": "fit",
+    "tables": {
+      "table.d4lut": "50ec1e391b53242b250d49082b5ad345cde13a22ea3fadc3d58ac12dc979b306"
+    }
+  },
+  "calibration": {
+    "camera": "NX300M",
+    "status": "unmeasured"
+  }
+}
