@@ -6,13 +6,14 @@
 - 输出：`looks/<key>/table.d4lut`
 - 输出大小：**4,380 字节**
 - 布局：3 个 9×9×9、10-bit 平面，每平面 730 个 uint16（729 个采样 + 1 个零填充）
-- 依赖：Python 3.8+，转换本身只用标准库；GUI 使用 Tkinter
+- 推荐：Windows 独立程序 `NyLutTool.exe`，不需要安装 Python
+- 备用：Python 3.8+ 源码版，转换只用标准库；GUI 使用 Tkinter
 
 本工具改编自 [YeJianbo/nx300m-mod](https://github.com/YeJianbo/nx300m-mod) 的 `tools/cube_to_d4.py`，按 AGPL-3.0 分发。
 
 ---
 
-## 快速使用（GUI）
+## 快速使用（Windows，无需 Python）
 
 Windows 双击：
 
@@ -20,7 +21,15 @@ Windows 双击：
 run_gui.bat
 ```
 
-或：
+卡上批量导入双击：
+
+```
+run-lut-import.bat
+```
+
+它们优先调用 `NyLutTool.exe`。只有 exe 不存在时才回退到 Python。
+
+源码版可选：
 
 ```bat
 python d4lut_tool.py --gui

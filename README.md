@@ -42,6 +42,7 @@
 2. 把 3D `.cube` 放进 `LUT-IN`；
 3. 双击卡根 `run-lut-import.bat`；
 4. 工具自动识别盘符并写入 `nx300m-mod/looks` 和 `looks.txt`；
+   它优先使用自带的 `NyLutTool.exe`，**不需要电脑安装 Python**；
 5. 安全弹出卡，插相机，关机再开机。
 
 每次导入是替换模式：只保留 `LUT-IN` 当前内容，作者默认风格强制保留；旧收藏、旧选择会清掉；不生成 `looks.old` / `state.old` / `looks.txt.bak`。
